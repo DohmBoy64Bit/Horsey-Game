@@ -1,0 +1,15 @@
+# Binaries
+*.exe
+*.dll
+*.zip
+
+# Logs
+*.txt
+!steam_appid.txt
+
+# Directories
+RE_Tools/
+data/
+save/
+sound/
+steam_settings/
